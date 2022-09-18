@@ -3,12 +3,14 @@
 Nhẫn cưới khắc tên là dòng trang sức cưới được khá nhiều người yêu thích. Đặc biệt là đối với các bạn trẻ theo phong cách năng động, cá tính. Vậy nên lựa chọn chiếc nhẫn cưới khắc tên như nào là hợp lý? Chọn mua ở đâu để đảm bảo mẫu mã đẹp, uy tín? Hãy cùng Tierra Diamond tìm hiểu kỹ hơn trong bài viết sau nhé!
 
 ****1. Nhẫn cưới khắc tên là gì?****
+
 Nhẫn cưới là một nét văn hóa đẹp xuất phát từ thời Trung cổ rồi ở Châu  u mang ý nghĩa tình yêu vẹn tròn, có sự gắn kết mãi mãi không có điểm cuối.
 
 Nhẫn cưới khắc tên là gì?
 Khắc tên trên nhẫn cưới là một hình thức lưu giữ khoảnh khắc tình yêu đẹp đẽ của đôi lứa. Đồng thời cũng là một xu hướng mang tính thời trang, sáng tạo cho dòng trang sức nhẫn cưới hiện nay.
 Một chiếc nhẫn cưới khắc tên chính là điểm nhấn cho tình yêu của hai người, tạo dấu ấn riêng biệt chỉ có hai người mới biết, cho dù có cùng kiểu nhẫn cưới thì đôi nhẫn vẫn là một bí mật, là kỷ vật minh chứng cho tình yêu của hai người đến mãi về sau.
 **2. Vì sao nhẫn cưới khắc tên là xu hướng phổ biến của nhẫn cưới tự thiết kế?**
+
 Nhẫn cưới khắc tên là một kiểu nhẫn cưới tự thiết kế, một trào lưu phát triển từ dòng nhẫn cưới truyền thống. Đó là những sáng tạo, đổi mới nhằm đáp ứng nhu cầu và thị hiếu khách hàng. Khắc tên trên nhẫn cưới mang đến vẻ đẹp mới mẻ, thời trang và tính ứng dụng cho dòng trang sức loại này.
 
 Khắc tên trên nhẫn cưới tạo nên những mẫu nhẫn tự thiết kế độc nhất vô nhị
